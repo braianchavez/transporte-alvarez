@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Transporte Álvarez: cargas generales y mudanzas en Provincia de Buenos Aires y CABA.">
+  <title>Transporte Álvarez | Cargas generales y mudanzas</title>
+
+  <!-- Tipografías (Google Fonts). No es un framework; solo fuentes. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR (sticky) ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo" aria-label="Transporte Álvarez, ir al inicio">TRANSPORTE <span>ÁLVAREZ</span></a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#hero">Inicio</a>
+        <a href="#empresa">Empresa</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Botón hamburguesa (solo visible en mobile) -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section id="hero" class="hero">
+      <!-- Imagen de fondo: camión de carga -->
+      <img class="hero-bg" src="images/hero.jpeg" alt="Camión de carga de Transporte Álvarez">
+      <!-- Overlay oscuro para legibilidad -->
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Cargas generales · Mudanzas</p>
+        <h1>Movemos lo que más importa.</h1>
+        <p class="hero-sub">Soluciones de transporte, cargas generales y mudanzas en Buenos Aires.</p>
+
+        <div class="hero-actions">
+          <!-- Botón principal: abre WhatsApp con mensaje precargado -->
+          <a href="https://wa.me/5491159957933?text=Hola%2C%20quisiera%20solicitar%20un%20presupuesto."
+             class="btn btn-primary" target="_blank" rel="noopener">Solicitar presupuesto</a>
+          <a href="#empresa" class="btn btn-ghost">Conocé nuestros servicios</a>
+        </div>
+      </div>
+
+      <!-- Indicador visual de scroll -->
+      <a href="#empresa" class="scroll-indicator" aria-label="Desplazarse hacia abajo"><span></span></a>
+    </section>
+
+    <!-- ============ 2. EMPRESA ============ -->
+    <section id="empresa" class="empresa">
+      <div class="container split">
+        <!-- Columna izquierda: imagen -->
+        <div class="empresa-media reveal">
+          <img src="images/empresa.jpeg" alt="Camión Iveco de Transporte Álvarez cargando en depósito" loading="lazy">
+        </div>
+
+        <!-- Columna derecha: texto y destacados -->
+        <div class="empresa-text reveal">
+          <p class="eyebrow">Quiénes somos</p>
+          <h2>Confianza en cada traslado.</h2>
+          <p>
+            Transporte Álvarez es una empresa dedicada al transporte de cargas generales y mudanzas.
+            Trabajamos con un servicio responsable, seguro y eficiente, cuidando cada carga como si fuera propia.
+          </p>
+
+          <!-- Tres elementos destacados -->
+          <ul class="highlights">
+            <li class="highlight">
+              <span class="icon">01</span>
+              <div>
+                <h3>Atención personalizada</h3>
+                <p>Escuchamos lo que necesitás y adaptamos el servicio a tu caso.</p>
+              </div>
+            </li>
+            <li class="highlight">
+              <span class="icon">02</span>
+              <div>
+                <h3>Compromiso y responsabilidad</h3>
+                <p>Cada traslado se realiza con cuidado, puntualidad y transparencia.</p>
+              </div>
+            </li>
+            <li class="highlight">
+              <span class="icon">03</span>
+              <div>
+                <h3>Cobertura PBA y CABA</h3>
+                <p>Llegamos a la Provincia de Buenos Aires y a la Ciudad Autónoma.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. GALERÍA ============ -->
+    <section id="galeria" class="galeria">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Galería</p>
+          <h2>Nuestro trabajo en movimiento.</h2>
+        </header>
+
+        <!-- Grid asimétrico estilo editorial (definido en CSS) -->
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-1.jpeg" alt="Carga y descarga de mercadería" loading="lazy">
+            <figcaption>Carga y descarga</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-2.jpeg" alt="Transporte de cargas generales" loading="lazy">
+            <figcaption>Cargas generales</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-3.jpeg" alt="Camión de mudanzas" loading="lazy">
+            <figcaption>Mudanzas</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-4.jpeg" alt="Transporte de mercadería" loading="lazy">
+            <figcaption>Transporte de mercadería</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-5.jpeg" alt="Mudanza con caja abierta" loading="lazy">
+            <figcaption>Mudanzas</figcaption>
+          </figure>
+          <figure class="gallery-item reveal">
+            <img src="images/galeria-6.jpeg" alt="Logística y distribución" loading="lazy">
+            <figcaption>Logística y distribución</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. CTA FINAL ============ -->
+    <section id="contacto" class="cta">
+      <!-- Imagen de fondo con overlay -->
+      <div class="cta-bg">
+        <img src="images/cta.jpeg" alt="Autoelevador cargando un camión" loading="lazy">
+      </div>
+
+      <div class="container cta-inner reveal">
+        <h2>¿Necesitás transportar algo?</h2>
+        <p class="lead">Contanos qué necesitás trasladar y te ayudamos a encontrar la mejor solución.</p>
+
+        <a href="https://wa.me/5491159957933" class="btn btn-primary btn-large" target="_blank" rel="noopener">
+          Contactar por WhatsApp
+        </a>
+
+        <p class="cta-alt">
+          ¿Preferís escribir? <a href="mailto:transporteavz@gmail.com">transporteavz@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 5. FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="logo">TRANSPORTE <span>ÁLVAREZ</span></a>
+        <p class="footer-tagline">Cargas generales • Mudanzas</p>
+        <p class="footer-location">Ubicación: PBA / CABA</p>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:transporteavz@gmail.com">transporteavz@gmail.com</a></li>
+          <li><a href="https://wa.me/5491159957933" target="_blank" rel="noopener">+54 9 11 5995-7933</a></li>
+          <li><a href="https://www.instagram.com/transportealvarez_/" target="_blank" rel="noopener">Instagram @transportealvarez_</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#empresa">Empresa</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Transporte Álvarez. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
